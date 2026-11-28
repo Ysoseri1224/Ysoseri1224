@@ -41,9 +41,5 @@ My site: [ysoseri.us](https://ysoseri.us)
 ## Recent activity
 
 <!--START_SECTION:activity-->
-- Pushed to [Ysoseri1224/proxyhub](https://github.com/Ysoseri1224/proxyhub) ×11 · 2026-11-27
-- Pushed to [Ysoseri1224/timeline](https://github.com/Ysoseri1224/timeline) · 2026-11-07
-- Pushed to [Ysoseri1224/luckyrong](https://github.com/Ysoseri1224/luckyrong) ×2 · 2026-11-07
-- Pushed to [Ysoseri1224/timeline](https://github.com/Ysoseri1224/timeline) · 2026-11-07
-- Pushed to [Ysoseri1224/luckyrong](https://github.com/Ysoseri1224/luckyrong) · 2026-11-07
+*No recent public activity.*
 <!--END_SECTION:activity-->
