@@ -41,5 +41,5 @@ My site: [ysoseri.us](https://ysoseri.us)
 ## Recent activity
 
 <!--START_SECTION:activity-->
-- Pushed to [Ysoseri1224/proxyhub](https://github.com/Ysoseri1224/proxyhub) ×2 · 2026-11-27
+*No recent public activity.*
 <!--END_SECTION:activity-->
